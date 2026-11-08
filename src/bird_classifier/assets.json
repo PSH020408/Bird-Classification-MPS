@@ -1,0 +1,23 @@
+{
+  "release": "v1.0.0",
+  "assets": {
+    "dataset": {
+      "filename": "course-birds-dataset.zip",
+      "bytes": 1020110543,
+      "sha256": "eb466d9d4d777b5c3ae9731f6ad0ccefa97cba37e3f9fc795d5da03d66f5ca23",
+      "url": "https://github.com/PSH020408/Bird-Classification-MPS/releases/download/v1.0.0/course-birds-dataset.zip"
+    },
+    "model_a": {
+      "filename": "best_model_A_final.pth",
+      "bytes": 351734941,
+      "sha256": "08d3100690bd9d7d759a1b899aebe2b98ebbf1d0ff3b121c361f0aed72a0c801",
+      "url": "https://github.com/PSH020408/Bird-Classification-MPS/releases/download/v1.0.0/best_model_A_final.pth"
+    },
+    "model_b": {
+      "filename": "best_model_B_final.pth",
+      "bytes": 347921362,
+      "sha256": "0199402cd021a2e0177a9c80e6fbd21118e66f628b50590e59d18dd7113622c7",
+      "url": "https://github.com/PSH020408/Bird-Classification-MPS/releases/download/v1.0.0/best_model_B_final.pth"
+    }
+  }
+}

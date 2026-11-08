@@ -1,0 +1,26 @@
+{
+  "author": "PARK, SEHO",
+  "files": [
+    {
+      "file": "best_model_A_final.pth",
+      "model_name": "convnextv2_base.fcmae_ft_in22k_in1k",
+      "classes": 200,
+      "bytes": 351734941,
+      "sha256": "08d3100690bd9d7d759a1b899aebe2b98ebbf1d0ff3b121c361f0aed72a0c801",
+      "format": "historical state_dict; inference supported, optimizer state absent",
+      "backup_has_identical_hash": true,
+      "upstream_license": "CC-BY-NC-4.0"
+    },
+    {
+      "file": "best_model_B_final.pth",
+      "model_name": "swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+      "classes": 200,
+      "bytes": 347921362,
+      "sha256": "0199402cd021a2e0177a9c80e6fbd21118e66f628b50590e59d18dd7113622c7",
+      "format": "historical state_dict; inference supported, optimizer state absent",
+      "backup_has_identical_hash": true,
+      "upstream_license": "MIT"
+    }
+  ],
+  "distribution": "GitHub Releases v1.0.0; source model and dataset conditions retained"
+}

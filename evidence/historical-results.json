@@ -1,0 +1,32 @@
+{
+  "author": "PARK, SEHO",
+  "status": "historical competition records",
+  "metric": "macro_f1",
+  "public_leaderboard_score": 0.9079,
+  "displayed_rank": 5,
+  "displayed_entries": 18,
+  "final_private_test_score": null,
+  "source": "saved competition leaderboard PDF",
+  "internal_holdout_best_f1": {
+    "convnext": 0.9195,
+    "swin": 0.9003
+  },
+  "report_only_experiments": [
+    {
+      "method": "equal ensemble",
+      "macro_f1": 0.9052
+    },
+    {
+      "method": "weighted ensemble 0.55:0.45",
+      "macro_f1": 0.9032
+    },
+    {
+      "method": "conditional ensemble",
+      "macro_f1": 0.9065
+    },
+    {
+      "method": "conditional ensemble + final TTA",
+      "macro_f1": 0.9079
+    }
+  ]
+}

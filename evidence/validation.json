@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-08",
+  "author": "PARK, SEHO",
+  "tests": {
+    "passed": 13,
+    "failed": 0
+  },
+  "static_checks": [
+    "ruff",
+    "compileall"
+  ],
+  "full_inference": {
+    "images": 1400,
+    "matches_archived_predictions": 1400,
+    "csv_sha256": "2cbeefa417e25e86694ec5189c534db920ba44e24176db006cc392cbd53098b6",
+    "mode": "legacy",
+    "device": "mps",
+    "seconds": 98.08032324997475,
+    "model_b_images": 161
+  },
+  "mac_training_checks": "see mac-training-verification.json; full-size updates and a bounded Swin recovery round trip",
+  "not_executed": [
+    "new full 70-epoch training campaigns",
+    "new server-side public/private scoring",
+    "always-B timing comparison"
+  ]
+}

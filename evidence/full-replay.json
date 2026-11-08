@@ -1,0 +1,44 @@
+{
+  "author": "PARK, SEHO",
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.15.0",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "device": "mps",
+    "machine": "arm64",
+    "mps_available": true,
+    "packages": {
+      "torchvision": "0.29.2",
+      "timm": "1.0.31",
+      "numpy": "2.5.4",
+      "scikit-learn": "1.9.1",
+      "pillow": "12.3.0"
+    }
+  },
+  "samples": 1400,
+  "tta_mode": "legacy",
+  "threshold": 0.75,
+  "images_using_model_b": 161,
+  "smoke_test_only": false,
+  "inference_seconds": 98.08032324997475,
+  "images_per_second": 14.274014946217669,
+  "weights_sha256": {
+    "A": "08d3100690bd9d7d759a1b899aebe2b98ebbf1d0ff3b121c361f0aed72a0c801",
+    "B": "0199402cd021a2e0177a9c80e6fbd21118e66f628b50590e59d18dd7113622c7"
+  },
+  "predictions": null,
+  "historical_comparison": {
+    "compared_images": 1400,
+    "reference_images": 1400,
+    "matching_predictions": 1400,
+    "agreement": 1.0,
+    "differences": [],
+    "reference_sha256": "2cbeefa417e25e86694ec5189c534db920ba44e24176db006cc392cbd53098b6",
+    "interpretation": "agreement with archived predictions; not ground-truth F1"
+  },
+  "submission_sha256": "2cbeefa417e25e86694ec5189c534db920ba44e24176db006cc392cbd53098b6",
+  "batch_size": 4,
+  "tta_chunk_size": 8,
+  "workers": 0,
+  "seed": 42
+}

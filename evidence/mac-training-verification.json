@@ -1,0 +1,37 @@
+{
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.15.0",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "device": "mps",
+    "machine": "arm64",
+    "mps_available": true,
+    "packages": {
+      "torchvision": "0.29.2",
+      "timm": "1.0.31",
+      "numpy": "2.5.4",
+      "scikit-learn": "1.9.1",
+      "pillow": "12.3.0"
+    }
+  },
+  "checks": {
+    "convnext": {
+      "original_weights_loaded": true,
+      "training_images": 2,
+      "optimizer_updates": 1,
+      "loss": 1.3557860851287842,
+      "parameter_changed": true,
+      "device": "mps:0"
+    },
+    "swin": {
+      "original_weights_loaded": true,
+      "training_images": 2,
+      "optimizer_updates": 2,
+      "loss": 0.5404019951820374,
+      "parameter_changed": true,
+      "device": "mps:0",
+      "resumed_update_loss": 0.4722301959991455,
+      "full_checkpoint_roundtrip_and_next_update": true
+    }
+  }
+}
