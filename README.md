@@ -12,6 +12,19 @@ models for uncertain cases, with six deterministic test-time views.
 [Dataset and trained models](https://github.com/PSH020408/Bird-Classification-MPS/releases/tag/v1.0.0) ·
 [Results and analysis](docs/RESULTS.md)
 
+## How it was built: problem → idea → result → feedback
+
+**Idea → design → build → feedback → revise.** The rows below are the points where a result pushed me to change the approach.
+
+| Problem I saw | Idea and approach | What the result showed | What I changed next |
+| --- | --- | --- | --- |
+| A single fine-tuned model stopped improving the public score | Combine two different backbones (ConvNeXtV2 + Swin) with an equal average | Macro F1 0.9052 | Tried to improve the combination itself |
+| Weighting the stronger model more (0.55 : 0.45) should have helped | Tested it instead of assuming | 0.9032, lower than the equal average | Dropped fixed weights; use model B only when model A is unsure (confidence ≤ 0.75): 0.9065 |
+| Predictions still changed with crop and scale | Average six test-time views (TTA) on the final pipeline | **0.9079**, fifth of 18 displayed entries | Recorded that the TTA mechanism was not isolated; listed the missing ablations |
+| The notebook result depended on Colab mounts and cell order | Rebuilt it as a local MPS package with hashes, checkpoints and tests | 1,400 / 1,400 archived predictions reproduced | Separated the historical score from what the new code proves |
+
+Intermediate scores are historical report records, not new reruns. Details: [docs/RESULTS.md](docs/RESULTS.md)
+
 ## Reproduce the archived predictions
 
 The dataset and original trained weights are available as release assets; Git
